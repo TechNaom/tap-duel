@@ -1,4 +1,4 @@
-# Tap Duel 🏏
+# Tap Duel <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/zap.svg" width="24" height="24" align="center" alt="">
 
 A two-player tap race on one phone. **Kohli (red) vs Rohit (blue), first to 1000 wins.**
 
